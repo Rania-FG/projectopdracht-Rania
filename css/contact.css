@@ -1,0 +1,81 @@
+.contact-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.contact-form h1 {
+  font-family: "Playfair Display", serif;
+  color: #5e503f;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.elements {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  color: #5e503f;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+  border: 1px solid #d1c5b8;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+  background-color: #fdfaf7;
+}
+
+.button {
+  background-color: #5e503f;
+  color: #ede6dd;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.2);
+}
+
+.map-placeholder {
+  background-color: #ede6dd;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a39382;
+  border: 2px solid #d1c5b8;
+}
+
+@media (min-width: 1024px) {
+  .contact-container {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .map-placeholder {
+    height: 600px;
+  }
+}

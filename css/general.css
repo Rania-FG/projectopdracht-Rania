@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ede6dd;
+  color: #0a0908;
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+}
+header {
+  background-color: #5e503f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #ede6dd;
+}
+
+.PureTreats h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-style: italic;
+  color: #ede6dd;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ede6dd;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #9a8e82;
+  letter-spacing: 1.5px;
+}
+
+@media (min-width: 768px) {
+  body {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 40px;
+    height: 60px;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 30px;
+  }
+}
+
+.footer {
+  background-color: #5e503f;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  display: block;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-text {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  color: #f9f9f7;
+  margin: 0;
+}
+
+.footer-name {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 25px 0;
+  }
+}

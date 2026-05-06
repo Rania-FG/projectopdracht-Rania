@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/shop.css" />
+    <title>Shop</title>
+    <script src="js/script.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <div class="PureTreats">
+        <h1>PureTreats</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="sidebar-column">
+        <aside class="sidebar-box">
+          <h3>Winkelmandje 🛒</h3>
+          <ul id="cart"></ul>
+          <p>
+            <strong>Totaal: € <span id="total">0</span></strong>
+          </p>
+          <button id="clear-cart" class="button">Leeg winkelmandje 🗑️</button>
+          <div id="msg-cart"></div>
+          <button id="checkout" class="button">Checkout</button>
+        </aside>
+
+        <aside class="sidebar-box">
+          <h3>verlanglijst ♡</h3>
+          <ul id="wishlist"></ul>
+          <button id="move-to-cart" class="button">
+            Zet alles in mandje 🛒
+          </button>
+          <div id="msg-wishlist"></div>
+        </aside>
+      </div>
+
+      <div class="title">
+        <h2>Onze Producten</h2>
+      </div>
+
+      <section class="products-grid">
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-De-Marmer-Collectie.html">
+              <img
+                src="./assets/images/De-Marmer-Collectie.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>De Marmer Collectie</h3>
+
+            <button
+              class="add-cart"
+              data-name="De Marmer Collectie"
+              data-price="35.00"
+              data-img="./assets/images/De-Marmer-Collectie.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="De Marmer Collectie"
+              data-price="35.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-PureTreats-Box.html">
+              <img
+                src="./assets/images/PureTreats-Box.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Pure Treats Box</h3>
+
+            <button
+              class="add-cart"
+              data-name="Pure Treats Box"
+              data-price="25.99"
+              data-img="./assets/images/PureTreats-Box.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Pure Treats Box"
+              data-price="25.99"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Energy-Bars.html">
+              <img src="./assets/images/Energy-Bars.jpg" class="card-image" />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Energy Bars</h3>
+
+            <button
+              class="add-cart"
+              data-name="Energy Bars"
+              data-price="8.00"
+              data-img="./assets/images/Energy-Bars.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Energy Bars"
+              data-price="8.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Gevulde-Dadels-Mix.html">
+              <img
+                src="./assets/images/Gevulde-Dadels-Mix.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Gevulde Dadels Mix</h3>
+
+            <button
+              class="add-cart"
+              data-name="Gevulde Dadels Mix"
+              data-price="12.00"
+              data-img="./assets/images/Gevulde-Dadels-Mix.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Gevulde Dadels Mix"
+              data-price="12.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Mix-van-Energy-Balls.html">
+              <img
+                src="./assets/images/Mix-van-Energy-Balls.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Energy Balls</h3>
+
+            <button
+              class="add-cart"
+              data-name="Energy Balls"
+              data-price="12.00"
+              data-img="./assets/images/Mix-van-Energy-Balls.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Energy Balls"
+              data-price="12.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Noten-en-Fruit-Chocolade-Bar.html">
+              <img
+                src="./assets/images/Noten-en-Fruit-Chocolade-Bar.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Noten en Fruit Chocolade Bar</h3>
+
+            <button
+              class="add-cart"
+              data-name="Noten en Fruit Chocolade Bar"
+              data-price="4.00"
+              data-img="./assets/images/Noten-en-Fruit-Chocolade-Bar.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Noten en Fruit Chocolade Bar"
+              data-price="4.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Pistache-Chocolade-Bar.html">
+              <img
+                src="./assets/images/Pistache-Chocolade-Bar.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Pistache Chocolade Bar</h3>
+
+            <button
+              class="add-cart"
+              data-name="Pistache Chocolade Bar"
+              data-price="4.00"
+              data-img="./assets/images/Pistache-Chocolade-Bar.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Pistache Chocolade Bar"
+              data-price="4.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-container">
+            <a href="product-Cocos-Chocolade-Bar.html">
+              <img
+                src="./assets/images/Cocos-Chocolade-Bar.jpg"
+                class="card-image"
+              />
+            </a>
+          </div>
+          <div class="card-content">
+            <h3>Cocos Chocolade Bar</h3>
+
+            <button
+              class="add-cart"
+              data-name="Cocos Chocolade Bar"
+              data-price="4.00"
+              data-img="./assets/images/Cocos-Chocolade-Bar.jpg"
+            >
+              🛒 Voeg toe aan mandje
+            </button>
+
+            <button
+              class="add-wishlist"
+              data-name="Cocos Chocolade Bar"
+              data-price="4.00"
+            >
+              ♡ voeg toe aan verlanglijst
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="footer">
+      <p class="footer-text">
+        &copy; 2026 <span class="footer-name">PureTreats</span>
+      </p>
+    </footer>
+  </body>
+</html>
